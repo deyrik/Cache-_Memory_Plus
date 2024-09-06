@@ -13,7 +13,7 @@ int main()
     int bufferPos = 0, bufferSize = 0; // Controle do buffer
 
     // Abrindo o arquivo para leitura
-    file = fopen("EntradaDezMil.txt", "r");
+    file = fopen("../../arquivo/EntradaDezMil.txt", "r");
     if (file == NULL)
     {
         printf("Erro ao abrir o arquivo.\n");

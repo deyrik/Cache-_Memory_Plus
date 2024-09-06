@@ -2,20 +2,20 @@
 #include <stdlib.h>
 #include <time.h>
 
-
-int main(){
+int main()
+{
     int i, numeros;
     FILE *arquivo;
-    arquivo = fopen("EntradaMil.txt", "w");
+    arquivo = fopen("../arquivo/EntradaMil.txt", "w");
 
     srand(time(NULL));
 
-    for(i=0; i<10000; i++){
+    for (i = 0; i < 10000; i++)
+    {
         numeros = rand() % 100000;
         fprintf(arquivo, "%d\n", numeros);
     }
 
     fclose(arquivo);
     return 0;
-
 }
